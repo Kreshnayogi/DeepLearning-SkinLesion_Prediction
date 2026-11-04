@@ -228,4 +228,4 @@ print(f"Test Accuracy: {accuracy * 100:.2f}%")
 
 ## 👤 Author
 
-* **Kreshnayogi Dava Berliansyach** — Yogyakarta, Indonesia
+* **Kreshnayogi Dava Berliansyach**
