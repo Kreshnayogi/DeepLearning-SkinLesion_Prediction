@@ -1,0 +1,13 @@
+# Dataset archives & raw image data
+Skin_Lesion.zip
+Skin_Lesion/
+data/
+
+# Large model checkpoints (>100 MB exceeds GitHub's limit)
+resnet_best_model.keras
+
+# Backups & system files
+*.backup
+.DS_Store
+.ipynb_checkpoints/
+
