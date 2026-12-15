@@ -49,12 +49,12 @@ Evaluated on the unseen test set (**360 Benign**, **300 Malignant**):
 pip install tensorflow opencv-python scikit-learn matplotlib pandas numpy
 ```
 
-1. **Run inference with the included MobileNet checkpoint** (`mobilenet_best_model.keras`, ~26 MB; the ~152 MB ResNet checkpoint is excluded via `.gitignore`):
-   ```python
-   import tensorflow as tf
-   model = tf.keras.models.load_model("mobilenet_best_model.keras")
-   ```
-2. **Reproduce full training & evaluation:** Download the [Kaggle dataset](https://www.kaggle.com/datasets/fanconic/skin-cancer-malignant-vs-benign) into `./Skin_Lesion/train` and `./Skin_Lesion/test`, then run [`DL-SkinCancerPrediction.ipynb`](DL-SkinCancerPrediction.ipynb).
+- **Run inference with the included MobileNet checkpoint** (`mobilenet_best_model.keras`, ~26 MB; the ~152 MB ResNet checkpoint is excluded via `.gitignore`):
+  ```python
+  import tensorflow as tf
+  model = tf.keras.models.load_model("mobilenet_best_model.keras")
+  ```
+- **Reproduce full training & evaluation:** Download the [Kaggle dataset](https://www.kaggle.com/datasets/fanconic/skin-cancer-malignant-vs-benign) into `./Skin_Lesion/train` and `./Skin_Lesion/test`, then run [`DL-SkinCancerPrediction.ipynb`](DL-SkinCancerPrediction.ipynb).
 
 ---
 
