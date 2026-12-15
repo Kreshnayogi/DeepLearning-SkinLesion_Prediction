@@ -35,14 +35,9 @@ Evaluated on the unseen test set (**360 Benign**, **300 Malignant**):
 
 **Key takeaway:** Depthwise separable convolutions cut checkpoint size by 83% while lifting accuracy by +6.6 points over the deeper ResNet trained from scratch on a small dataset. MobileNet's default 0.5 threshold favors high clinical sensitivity—missing only **1 of 300** malignancies—at the cost of **146 benign false positives** (59.4% specificity). For screening workflows this bias is preferable to false negatives, and could be tuned further via ROC threshold calibration or pretrained transfer learning.
 
-<details>
-<summary>Training & validation curves</summary>
-
 | MobileNet Training Curves | ResNet Training Curves |
 | :---: | :---: |
 | ![MobileNet Training Metrics](assets/mobilenet_training_metrics.png) | ![ResNet Training Metrics](assets/resnet_training_metrics.png) |
-
-</details>
 
 ## Tech Stack
 
