@@ -1,6 +1,6 @@
 # Skin Lesion Classification (Benign vs. Malignant)
 
-A computer vision pipeline that classifies dermatological skin lesions as **Benign** or **Malignant** using custom **ResNet** and **MobileNet-inspired** CNNs built from scratch in TensorFlow/Keras. To handle hair occlusions common in dermoscopy images, every input passes through an automated OpenCV morphological hair-removal and inpainting step. On the 660-image ISIC test set, the lightweight depthwise-separable MobileNet model reached **77.7% test accuracy** and **99.7% malignant recall (299/300)** in a **~26 MB** footprint—outperforming the ~152 MB ResNet baseline (**71.1% accuracy**).
+A computer vision pipeline that classifies dermatological skin lesions as **Benign** or **Malignant** using custom **ResNet** and **MobileNet-inspired** CNNs built in TensorFlow/Keras. To handle hair occlusions common in dermoscopy images, every input passes through an automated OpenCV morphological hair-removal and inpainting step. On the 660-image ISIC test set, the lightweight depthwise-separable MobileNet model reached **77.7% test accuracy** and **99.7% malignant recall (299/300)** in a **~26 MB** footprint—outperforming the ~152 MB ResNet baseline (**71.1% accuracy**).
 
 ## Hair-Removal Preprocessing Pipeline
 
